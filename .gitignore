@@ -1,0 +1,26 @@
+# Environment / secrets
+.env
+
+# Player stats (per-deployment runtime data, not source)
+data/stats/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+*.log
